@@ -1,0 +1,101 @@
+{
+    "name": "Bhargavi Avula",
+    "education": {
+        "degree": "B.Tech",
+        "branch": "Computer Science Engineering"
+    },
+    "experience_level": "Fresher",
+
+    "technical_skills": [
+        "Python",
+        "SQL",
+        "Java",
+        "C",
+        "HTML",
+        "CSS",
+        "JavaScript"
+    ],
+
+    "ai_skills": [
+        "Generative AI",
+        "AI Agents",
+        "Prompt Engineering",
+        "API Integration",
+        "Browser Automation"
+    ],
+
+    "projects": [
+        {
+            "name": "AI Browser Automation Agent",
+            "technologies": [
+                "Python",
+                "AI",
+                "Browser Automation"
+            ]
+        },
+        {
+            "name": "Automatic Jowar Roti Maker",
+            "technologies": [
+                "ESP32",
+                "IoT",
+                "Sensors",
+                "Android"
+            ]
+        },
+        {
+            "name": "Sasya Sudha",
+            "technologies": [
+                "PHP",
+                "MySQL",
+                "HTML",
+                "CSS"
+            ]
+        }
+    ],
+
+    "preferred_roles": [
+        "Software Engineer",
+        "Python Developer",
+        "AI Engineer",
+        "Machine Learning Engineer",
+        "Data Analyst",
+        "Software Developer"
+    ],
+
+    "preferred_locations": [
+        "Hyderabad",
+        "Bengaluru",
+        "Pune",
+        "Chennai",
+        "Remote"
+    ],
+
+    "job_preferences": {
+        "target_roles": [
+        "Junior AI Engineer",
+        "AI Engineer",
+        "Python Developer",
+        "Junior Python Developer",
+        "Software Engineer",
+        "Associate Software Engineer",
+        "Automation Engineer",
+        "QA Automation Engineer",
+        "Junior Data Analyst"
+    ],
+
+    "preferred_locations": [
+        "Hyderabad",
+        "Bengaluru",
+        "Remote"
+    ],
+
+    "experience_level": [
+        "Fresher",
+        "0-1 years",
+        "0-2 years"
+    ],
+
+    "minimum_match_score": 70
+}
+
+}
